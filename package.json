@@ -1,0 +1,21 @@
+{
+  "name": "irispayproject",
+  "version": "1.0.0",
+  "main": "interact.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "ethereumjs-wallet": "^1.0.2",
+    "express": "^4.21.0",
+    "web3": "^1.7.4"
+  }
+}
